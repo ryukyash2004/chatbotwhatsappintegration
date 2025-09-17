@@ -1,0 +1,85 @@
+# Core FastAPI and web framework - Updated versions
+fastapi==0.115.4
+uvicorn[standard]==0.32.1
+python-multipart==0.0.16
+aiofiles==24.1.0
+
+# Database and ORM - Latest stable versions
+sqlalchemy==2.0.36
+alembic==1.14.0
+psycopg2-binary==2.9.10
+redis==5.2.0
+python-decouple==3.8
+
+# WhatsApp and SMS integration - Updated
+twilio==9.3.7
+requests==2.32.3
+httpx==0.28.1
+
+# AI and NLP libraries - Fixed problematic packages
+openai==1.54.4
+langdetect==1.0.9
+# Removed problematic googletrans, using alternative
+deep-translator==1.11.4
+transformers==4.46.3
+torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+sentence-transformers==3.3.1
+
+# Text processing and translation - Updated
+nltk==3.9.1
+# Removed problematic spacy initially, can add later if needed
+# indic-transliteration==2.3.42  # Often problematic, using alternative
+
+# Audio processing (for voice features) - Updated
+gtts==2.5.3
+pydub==0.25.1
+SpeechRecognition==3.12.0
+
+# HTTP clients and API tools - Fixed versions
+aiohttp==3.11.10
+websockets==14.1
+
+# Data validation and parsing - Latest
+pydantic==2.10.2
+python-dateutil==2.9.0.post0
+pytz==2024.2
+
+# Logging and monitoring - Updated
+loguru==0.7.2
+# sentry-sdk[fastapi]==1.45.1  # Optional, add if needed
+
+# Testing - Latest
+pytest==8.3.4
+pytest-asyncio==0.24.0
+
+# Deployment and containerization - Updated
+gunicorn==23.0.0
+
+# Security - Updated
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+cryptography==43.0.3
+
+# Utilities - Updated versions
+schedule==1.2.2
+# celery==5.4.0  # Optional for background tasks
+pandas==2.2.3
+openpyxl==3.1.5
+
+# Image processing - Updated
+Pillow==11.0.0
+
+# Additional useful packages
+pyyaml==6.0.2
+email-validator==2.2.0
+jinja2==3.1.4
+
+# Rate limiting
+slowapi==0.1.9
+
+# JSON handling
+ujson==5.10.0
+
+# Environment and configuration
+environs==11.2.2
